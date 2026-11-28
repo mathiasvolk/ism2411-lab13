@@ -1,2 +1,5 @@
-# ism2411-lab13
-Lab #13 for ISM2411
+# ISM2411 Lab 13 — First DataFrame — Retail Sales Explorer
+
+Mathias Volk
+
+python3 explore.py
