@@ -1,3 +1,16 @@
+# --- Self-Reflection Questions ---
+
+"""
+1) A boolean filter allows you to select specific rows frm a data set based on conditions you define. It evaluates each row as True or False, and returns the rows that meet the specified conditions.
+2) df["revenue"] returns a Series, while df[["revenue"]] returns a DataFrame. If I want to perform calculations on a single column, a Series is useful. If I want a table or will select multiple columns later, a DataFrame is better.
+3) Pandas allows you to process and analyze thousands of rows with reusable code. Instead of manually doing all the work in excel, you write one script and apply it to everything. 
+
+
+"""
+
+
+
+
 import pandas as pd
 
 # --- Exercise 1 ---
