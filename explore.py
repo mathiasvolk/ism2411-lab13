@@ -7,7 +7,7 @@ df = pd.read_csv("data/retail_sales.csv")
 print(df.head())
 print(df.shape)
 print(df.columns.tolist())
-print(df.types)
+print(df.dtypes)
 print()
 
 # --- Exercise 2 ---
@@ -27,7 +27,7 @@ print()
 
 # --- Exercise 4 ----
 
-big_south = df[(df['region'] == 'South' & (df['revenue']>1000))]
+big_south = df[(df['region'] == 'South') & (df['revenue']>1000)]
 
 print(len(big_south))
 print(big_south.head())
@@ -43,6 +43,18 @@ print(df['per_unit'].mean())
 print(df['region'].unique())
 print(df['region'].value_counts())
 
+# --- Exercise 7 ---
 
+selected = df[['region','product','revenue']]
+
+print(selected.shape)
+print(selected.head())
+
+# --- Exercise 8 ---
+
+df.to_csv('data/explored.csv',index=False)
+
+print()
+print("File Saved Succesfully!")
 
 
